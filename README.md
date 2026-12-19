@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-gemma4-31b
 
 Tinfoil confidential enclave configuration for
